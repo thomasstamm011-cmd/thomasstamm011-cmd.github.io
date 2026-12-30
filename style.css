@@ -1,0 +1,37 @@
+body {
+    font-family: arial;
+}
+
+/* le tableau, centré sur la page */
+table {
+    border-collapse: separate;
+    margin: auto;
+    width: 90%;
+}
+
+/* titre */
+caption {
+    color: rgb(0, 51, 153);
+    font-size: 1.3em;
+    text-align: center;
+    background-color: rgb(240, 250, 255);
+    border: 1px solid gray;
+    padding: 20px;
+}
+
+/* les cases */
+td {
+    border: 1px solid gray;
+    padding: 15px;
+    background-color: rgb(240, 250, 255);
+    width: 50%;
+}
+
+.centre {
+    text-align: center;
+}
+
+/* contour de la photo */
+.cadre {
+    border: 2px solid black;
+}
